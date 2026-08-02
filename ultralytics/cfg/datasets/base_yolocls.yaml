@@ -1,0 +1,7 @@
+path: ../datasets/your_dataset
+train: train
+val: val
+nc: 2
+names:
+  0: no_crack
+  1: crack

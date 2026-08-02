@@ -1,0 +1,14 @@
+path: Mobile Phone.v1i.yolov11
+train: train/images
+val: val/images
+test: test/images
+
+nc: 1
+names: ['mobile_phonerotation']
+
+roboflow:
+  workspace: assignment-v2gus
+  project: mobile-phone-txrm1
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/assignment-v2gus/mobile-phone-txrm1/dataset/1

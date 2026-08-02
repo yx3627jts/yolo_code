@@ -1,0 +1,7 @@
+path: C:\code\deepleaning\ultralytics-8.3.163\datasets\cls_brokenPhone
+train: train
+val: val
+nc: 2
+names:
+  0: crack
+  1: no_crack

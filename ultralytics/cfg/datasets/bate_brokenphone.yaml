@@ -1,0 +1,14 @@
+path: Mobile phone detection.v1i.yolov11
+train: train/images
+val: val/images
+test: test/images
+
+nc: 2
+names: ['complete', 'screen crack']
+
+roboflow:
+  workspace: sengital-limited-ohknf
+  project: mobile-phone-detection-5mnmq
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sengital-limited-ohknf/mobile-phone-detection-5mnmq/dataset/1
